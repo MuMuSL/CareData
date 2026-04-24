@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list *)",
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(where wkhtmltopdf *)",
+      "Bash(python -c \"print\\('hello'\\)\")",
+      "Bash(npx --version)"
+    ]
+  }
+}

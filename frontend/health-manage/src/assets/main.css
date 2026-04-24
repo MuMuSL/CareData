@@ -1,0 +1,54 @@
+/* ===== 全局样式 ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --primary:   #409eff;
+  --success:   #67c23a;
+  --warning:   #e6a23c;
+  --danger:    #f56c6c;
+  --bg:        #f0f2f5;
+  --card-bg:   #ffffff;
+  --text:      #303133;
+  --text-sub:  #909399;
+  --radius:    12px;
+  --shadow:    0 2px 12px rgba(0,0,0,0.08);
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* 状态颜色 */
+.status-normal  { color: var(--success); }
+.status-warning { color: var(--warning); }
+.status-danger  { color: var(--danger);  }
+
+/* 健康等级徽标 */
+.level-badge {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.level-excellent { background: #f0f9eb; color: #67c23a; }
+.level-good      { background: #ecf5ff; color: #409eff; }
+.level-fair      { background: #fdf6ec; color: #e6a23c; }
+.level-poor      { background: #fef0f0; color: #f56c6c; }
+
+/* 卡片通用 */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+/* 动画 */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50%       { transform: scale(1.08); }
+}
+.pulse { animation: pulse 1.5s ease-in-out infinite; }
